@@ -34,11 +34,16 @@
       </div>
     </section>
     <section class="container">
-      <div class="row">
-        <div class="col-100 text-center">
-          <p><strong><em>Elit culpa id mollit irure sit. Ex ut et ea esse culpa officia ea incididunt elit velit veniam qui. Mollit deserunt culpa incididunt laborum commodo in culpa.</em></strong></p>
-        </div>
-      </div>
+        <?php include "otazky.php"; ?>
+        <?php for ($i = 0; $i < count($otazky); $++) { ?>
+            <div class="accordion">
+                <div class="question"><?php echo $otazky[$i]; ?></div>
+                <div class="answer"><?php echo $odpovede[$i]; ?></div>
+            </div>
+               
+        <?php } ?>
+        
+    
     </section>
       <section class="container">
       <div class="accordion">
@@ -88,4 +93,5 @@
 <script src="js/accordion.js"></script>
 <script src="js/menu.js"></script>
 </body>
+
 </html>
